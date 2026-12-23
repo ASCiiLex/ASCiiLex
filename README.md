@@ -5,7 +5,7 @@
 
 **Django · React · PostgreSQL · Python · TypeScript · Web3**
 
-Construyo aplicaciones web desde el modelo de datos hasta el despliegue, y antes de escribir código me pregunto para quién es y qué problema resuelve. Vengo del mundo de la empresa —negocio, marketing y gestión— y lo combino con el desarrollo Full Stack y la formación en Blockchain.
+Construyo aplicaciones web desde el modelo de datos hasta el despliegue, y antes de escribir código me pregunto para quién es y qué problema resuelve. Vengo del mundo de la empresa —negocio, marketing y gestión— y lo combino con el desarrollo Full Stack y Blockchain.
 
 Me interesa construir soluciones útiles, entender cómo funcionan de principio a fin y seguir aprendiendo mediante proyectos reales.
 
@@ -18,7 +18,7 @@ Me interesa construir soluciones útiles, entender cómo funcionan de principio 
 - **Bases de datos:** SQL, PostgreSQL, SQLite, Redis
 - **Herramientas:** Git, GitHub, Docker, Linux y terminal, Cloudflare
 - **IA:** IA generativa, agentes y automatización
-- **Formación en Blockchain y Web3:** Solidity, EVM, Ethers.js, Web3Modal, Rust y Go
+- **Blockchain y Web3:** Solidity, EVM, Ethers.js, Web3Modal, Rust y Go
 
 ## 🚀 Proyectos destacados
 
@@ -62,7 +62,7 @@ Antes del código trabajé en finanzas, organización de eventos, ventas (tambi�
 ## 📚 Formación especializada
 
 - **Máster en Desarrollo Web Full Stack** (Conquer Blocks, 2026): Python, Django, React, bases de datos, desarrollo web e IA aplicada. TFM: RevealLess.
-- **Máster en Desarrollo Blockchain** (Conquer Blocks, en curso): Solidity, EVM y tecnologías Web3.
+- **Máster en Desarrollo Blockchain** (Conquer Blocks, 2026): Solidity, EVM, Ethers.js, Rust, Go y tecnologías Web3.
 - **Máster en Marketing Digital** (ICEMD, 2016–2017).
 - **Grado en ADE y Título Superior en Dirección de Marketing y Gestión Comercial** (URJC · ESIC).
 
