@@ -9,7 +9,7 @@ Construyo aplicaciones web desde el modelo de datos hasta el despliegue, y antes
 
 Me interesa construir soluciones útiles, entender cómo funcionan de principio a fin y seguir aprendiendo mediante proyectos reales.
 
-🌐 **Portfolio:** [portfolio.alejandrosanchezcuetara.workers.dev](https://portfolio.alejandrosanchezcuetara.workers.dev/)
+🌐 **Portfolio:** [alejandrosanchezcuetara.es](https://alejandrosanchezcuetara.es/)
 
 ## 🛠️ Tecnologías y herramientas
 
@@ -26,25 +26,25 @@ Me interesa construir soluciones útiles, entender cómo funcionan de principio 
 
 Red social que protege frente a los spoilers adaptando la visibilidad de las publicaciones al progreso narrativo de cada usuario. Desarrollada con Django, React y PostgreSQL, incorpora un motor de visibilidad propio e IA como asistente para clasificar las revelaciones, manteniendo el control final en manos del autor. TFM del Máster Full Stack, defendido y aprobado.
 
-🔗 [revealless.es](https://revealless.es) · 📄 [Caso de estudio](https://portfolio.alejandrosanchezcuetara.workers.dev/proyectos/revealless)
+🔗 [revealless.es](https://revealless.es) · 📄 [Caso de estudio](https://alejandrosanchezcuetara.es/proyectos/revealless)
 
 ### [Madrid Hand Surgery Center](https://github.com/ASCiiLex/madrid-hand-surgery-center)
 
 Web corporativa para una clínica, realizada con WordPress y Elementor Pro: configuración, contenidos, SEO y reserva de citas online. Las citas llegan solo por posicionamiento orgánico, sin publicidad.
 
-🔗 [madridhand.es](https://madridhand.es) · 📄 [Caso de estudio](https://portfolio.alejandrosanchezcuetara.workers.dev/proyectos/madrid-hand)
+🔗 [madridhand.es](https://madridhand.es) · 📄 [Caso de estudio](https://alejandrosanchezcuetara.es/proyectos/madrid-hand)
 
 ### [SistemaInventario_Django](https://github.com/ASCiiLex/SistemaInventario_Django)
 
 Aplicación SaaS de gestión de inventario desarrollada con Django, con soporte multiorganización, stock por ubicación, alertas de stock bajo, auditoría y lógica de dominio real.
 
-📄 [Caso de estudio](https://portfolio.alejandrosanchezcuetara.workers.dev/proyectos/sistema-inventario)
+🔗 [Probar la demo](https://sistemainventario.up.railway.app) · 📄 [Caso de estudio](https://alejandrosanchezcuetara.es/proyectos/sistema-inventario)
 
 ### [Portfolio](https://github.com/ASCiiLex/portfolio)
 
 Mi web personal: bilingüe (ES/EN), prerenderizada por ruta para SEO y vistas previas, con modo oscuro y desplegada en Cloudflare. Hecha con React, TypeScript y Vite.
 
-🔗 [Ver la web](https://portfolio.alejandrosanchezcuetara.workers.dev/)
+🔗 [Ver la web](https://alejandrosanchezcuetara.es/)
 
 ### [Proyecto-ReactJS](https://github.com/ASCiiLex/Proyecto-ReactJS)
 
@@ -68,8 +68,8 @@ Antes del código trabajé en finanzas, organización de eventos, ventas (tambi�
 
 ## 📫 Contacto
 
-- **Portfolio:** [portfolio.alejandrosanchezcuetara.workers.dev](https://portfolio.alejandrosanchezcuetara.workers.dev/)
-- **¿Tienes un proyecto o buscas a alguien para tu equipo?** [Cuéntamelo aquí](https://portfolio.alejandrosanchezcuetara.workers.dev/#que-necesitas)
+- **Portfolio:** [alejandrosanchezcuetara.es](https://alejandrosanchezcuetara.es/)
+- **¿Tienes un proyecto o buscas a alguien para tu equipo?** [Cuéntamelo aquí](https://alejandrosanchezcuetara.es/#que-necesitas)
 - **LinkedIn:** [Alejandro Sánchez Cuétara](https://www.linkedin.com/in/alejandro-sanchez-cuetara)
 - **Email:** alejandrosanchezcuetara@gmail.com
 - **GitHub:** [@ASCiiLex](https://github.com/ASCiiLex)
